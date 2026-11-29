@@ -13,7 +13,7 @@ Software Developer with experience in Object-Oriented Languages and Data Structu
 
 **Backend:** Django, Javascript
 
-**Frontend:**REACT, Tailwind
+**Frontend:** REACT, Tailwind
 ## Contact
 
 - GitHub: [@kbdd23](https://github.com/kbdd23)
