@@ -7,10 +7,13 @@
 Software Developer with experience in Object-Oriented Languages and Data Structures.
 
 ## Tech Stack
+**Languages**: C, C#, C++, Ruby, Python
 
-**Backend:** Python, Javascript, Ruby, SQL, NoSQL
+**Data Structures**: MySQL, PostgreSQL, MongoDB, SQLlite
 
-**Frontend:** HTML, REACT, TypeScript
+**Backend:** Django, Javascript
+
+**Frontend:**REACT, Tailwind
 ## Contact
 
 - GitHub: [@kbdd23](https://github.com/kbdd23)
