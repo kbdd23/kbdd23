@@ -26,7 +26,7 @@ Full-Stack Software Developer with experience in Object-Oriented Programming, We
 ## Contact
 
 - GitHub: [@kbdd23](https://github.com/kbdd23)
-- Email: (franciscojavier.inst@gmail.com)
+- Email: franciscojavier.inst@gmail.com
 - Linkedin: https://www.linkedin.com/in/francisco-vera-r%C3%ADos-9aa6b1387/ 
 
 ---
