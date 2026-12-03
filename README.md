@@ -4,7 +4,7 @@
 
 ## About Me
 
-Full-Stack Software Developer with experience in Object-Oriented Languages and Data Structures.
+Full-Stack Software Developer with experience in Object-Oriented Languages, Web developing, and Data Structures.
 
 ## Tech Stack
 **Languages**: C, C#, C++, Ruby, Python, Kotlin
