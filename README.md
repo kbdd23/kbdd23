@@ -13,21 +13,22 @@ Full-Stack Software Developer with experience in Object-Oriented Programming, We
 
 **Databases**: MySQL, PostgreSQL, MongoDB, SQLlite
 
-**Backend:** Django, Node.js
+**Backend:** Django
 
-**Frontend:** REACT, Tailwind CSS
+**Frontend:** React, Bootstrap CSS
 
 **Mobile**: Android, Kivy (Python)
 
-**Cloud/Deploy**: Vercel, Render, Railway, Clever Cloud, Cloudinary, Atlas, Aiven, MailTrap
+**Cloud & Services**: Vercel, Render, Railway, Clever Cloud, Cloudinary, MongoDB Atlas, Aiven, Mailtrap
 
-**Tools**: Git, Android Studio, DBeaver, Laragon, phpMyAdmin, MySQL Workbench, Unity, ArduinoIDE
+**Tools**: Git, GitHub, npm, Vite, Android Studio, DBeaver, Laragon, phpMyAdmin, MySQL Workbench, Arduino IDE
 
 ## Contact
 
 - GitHub: [@kbdd23](https://github.com/kbdd23)
 - Email: (franciscojavier.inst@gmail.com)
+- Linkedin: [https://www.linkedin.com/in/francisco-vera-r%C3%ADos-9aa6b1387/]
 
 ---
 
-*Currently learning by building.*
+***Currently learning by building.***
