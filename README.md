@@ -4,10 +4,10 @@
 
 ## About Me
 
-Software Developer with experience in Object-Oriented Languages and Data Structures.
+Full-Stack Software Developer with experience in Object-Oriented Languages and Data Structures.
 
 ## Tech Stack
-**Languages**: C, C#, C++, Ruby, Python
+**Languages**: C, C#, C++, Ruby, Python, Kotlin
 
 **Data Structures**: MySQL, PostgreSQL, MongoDB, SQLlite
 
