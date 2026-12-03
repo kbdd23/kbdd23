@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/kbddDev.png" alt="kbddDev - Software Developer" width="800"/>
+  <img width="1012" height="326" alt="imagen" src="https://github.com/user-attachments/assets/2549d1ca-ace7-4f0b-ad0d-5ba24fcea04e" />
 </div>
 
 ## About Me
