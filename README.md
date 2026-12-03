@@ -7,7 +7,7 @@
 Full-Stack Software Developer with experience in Object-Oriented Programming, Web Development, and Databases.
 
 ## Tech Stack
-**Languages**: Python, Kotlin, Javascript, C, C#, C++, Ruby
+**Languages**: Python, Kotlin, Javascript, C, C#, C++, Bash, Ruby
 
 **Markup**: HTML, XML, Markdown
 
@@ -21,7 +21,7 @@ Full-Stack Software Developer with experience in Object-Oriented Programming, We
 
 **Cloud/Deploy**: Vercel, Render, Railway, Clever Cloud, Cloudinary, Atlas, Aiven, MailTrap
 
-**Tools**:Git, Android Studio, DBeaver, Laragon, phpMyAdmin, MySQL Workbench, Unity, ArduinoIDE
+**Tools**: Git, Android Studio, DBeaver, Laragon, phpMyAdmin, MySQL Workbench, Unity, ArduinoIDE
 
 ## Contact
 
