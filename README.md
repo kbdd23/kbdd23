@@ -4,16 +4,25 @@
 
 ## About Me
 
-Full-Stack Software Developer with experience in Object-Oriented Languages, Web developing, and Data Structures.
+Full-Stack Software Developer with experience in Object-Oriented Programming, Web Development, and Databases.
 
 ## Tech Stack
-**Languages**: C, C#, C++, Ruby, Python, Kotlin
+**Languages**: Python, Kotlin, Javascript, C, C#, C++, Ruby
 
-**Data Structures**: MySQL, PostgreSQL, MongoDB, SQLlite
+**Markup**: HTML, XML, Markdown
 
-**Backend:** Django, Javascript
+**Databases**: MySQL, PostgreSQL, MongoDB, SQLlite
 
-**Frontend:** REACT, Tailwind
+**Backend:** Django, Node.js
+
+**Frontend:** REACT, Tailwind CSS
+
+**Mobile**: Android, Kivy (Python)
+
+**Cloud/Deploy**: Vercel, Render, Railway, Clever Cloud, Cloudinary, Atlas, Aiven, MailTrap
+
+**Tools**:Git, Android Studio, DBeaver, Laragon, phpMyAdmin, MySQL Workbench, Unity, ArduinoIDE
+
 ## Contact
 
 - GitHub: [@kbdd23](https://github.com/kbdd23)
