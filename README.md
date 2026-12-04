@@ -7,23 +7,23 @@
 Full-Stack Software Developer with experience in Object-Oriented Programming, Web Development, and Databases.
 
 ## Tech Stack
-**Languages**: Python, Javascript, Bash, C, C++, C#, Ruby, Kotlin
+**Languages**: Python, Javascript, Bash, C, C++, C#
 
 **Markup**: HTML, XML, Markdown
 
 **Databases**: MySQL, PostgreSQL, MongoDB, SQLlite
 
-**Backend:** Django
+**Backend:** Django, FastAPI
 
 **Frontend:** React, Bootstrap
 
-**Mobile**: Android, Kivy (Python)
+**Mobile**: Android Studio, Kivy (Python)
 
-**Cloud & Services**: Vercel, Render, Railway, Clever Cloud, Cloudinary, MongoDB Atlas, Aiven, Mailtrap
+**Cloud & Services**: Vercel, Render, Railway, Clever Cloud, Cloudinary, MongoDB Atlas, Aiven, Mailtrap, SendGrid
 
-**AI & Engineering**: RAG pipelines, Vector search (sqlite-vec, FastEmbed), Embeddings, Agent lifecycle hooks
+**AI & Engineering**: RAG pipelines, Vector search (sqlite-vec, FastEmbed), Embeddings, Agent lifecycles & orchestration
 
-**Tools**: Git, GitHub, npm, Vite, Android Studio, DBeaver, Laragon, phpMyAdmin, MySQL Workbench, Arduino IDE, dotnet CLI, , MCP Client
+**Tools**: Git, GitHub, npm, Vite, DBeaver, Laragon, phpMyAdmin, MySQL Workbench, Arduino IDE, dotnet CLI, MCP Client
 
 ## Contact
 
