@@ -13,7 +13,7 @@ Full-Stack Software Developer with experience in Object-Oriented Programming, We
 
 **Databases**: MySQL, PostgreSQL, MongoDB, SQLlite
 
-**Backend:** Django, FastAPI
+**Backend:** Django
 
 **Frontend:** React, Bootstrap
 
