@@ -21,6 +21,8 @@ Full-Stack Software Developer with experience in Object-Oriented Programming, We
 
 **Cloud & Services**: Vercel, Render, Railway, Clever Cloud, Cloudinary, MongoDB Atlas, Aiven, Mailtrap
 
+**AI & Engineering**: RAG pipelines, Vector search (sqlite-vec, FastEmbed), Embeddings, Agent lifecycle hooks, MCP Servers
+
 **Tools**: Git, GitHub, npm, Vite, Android Studio, DBeaver, Laragon, phpMyAdmin, MySQL Workbench, Arduino IDE, dotnet CLI
 
 ## Contact
