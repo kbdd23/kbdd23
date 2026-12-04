@@ -9,7 +9,7 @@ Full-Stack Software Developer with experience in Object-Oriented Programming, We
 ## Tech Stack
 **Languages**: Python, Javascript, Bash, C, C++, C#
 
-**Markup**: HTML, XML, Markdown
+**Markup**: HTML, Markdown
 
 **Databases**: MySQL, PostgreSQL, MongoDB, SQLlite
 
