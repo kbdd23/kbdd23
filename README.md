@@ -37,7 +37,7 @@ Full-Stack Software Developer with experience in Object-Oriented Programming, We
 
 **Backend**: Pydantic, Django REST Framework
 
-**Frontend**: Tailwind
+**Frontend**: Typescript
 
 **AI**: Models integrations, Pipelines optimization 
 
