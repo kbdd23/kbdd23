@@ -34,9 +34,15 @@ Full-Stack Software Developer with experience in Object-Oriented Programming, We
 ---
 
 ## Learning
+
 **Backend**: Pydantic, Django REST Framework
+
 **Frontend**: Tailwind
+
 **AI**: Models integrations, Pipelines optimization 
+
 **Languages**: Kotlin/XML, Ruby
+
+---
 
 ***Currently learning by building.***
