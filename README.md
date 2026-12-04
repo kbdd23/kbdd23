@@ -23,7 +23,7 @@ Full-Stack Software Developer with experience in Object-Oriented Programming, We
 
 **AI & Engineering**: RAG pipelines, Vector search (sqlite-vec, FastEmbed), Embeddings, Agent lifecycles & orchestration
 
-**Tools**: Git, GitHub, npm, Vite, DBeaver, Laragon, phpMyAdmin, MySQL Workbench, Arduino IDE, dotnet CLI, MCP Client
+**Tools**: Git, GitHub, npm, Vite, DBeaver, Laragon, phpMyAdmin, MySQL Workbench, Arduino IDE, dotnet CLI, MCP Client, Linux configuration
 
 ## Contact
 
@@ -32,5 +32,11 @@ Full-Stack Software Developer with experience in Object-Oriented Programming, We
 - Linkedin: https://www.linkedin.com/in/francisco-vera-r%C3%ADos-9aa6b1387/ 
 
 ---
+
+## Learning
+**Backend**: Pydantic, Django REST Framework
+**Frontend**: Tailwind
+**AI**: Models integrations, Pipelines optimization 
+**Languages**: Kotlin/XML, Ruby
 
 ***Currently learning by building.***
